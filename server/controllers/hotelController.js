@@ -1,4 +1,4 @@
-/*import Hotel from "../models/Hotel.js"
+import Hotel from "../models/Hotel.js"
 import User from "../models/User.js"
 
 export const registerHotel=async(req,res)=>{
@@ -21,4 +21,4 @@ export const registerHotel=async(req,res)=>{
         res.json({success:false,message:error.message})
         
     }
-}*/
+}

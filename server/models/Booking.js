@@ -1,4 +1,4 @@
-/*import mongoose from "mongoose";
+import mongoose from "mongoose";
 
 const BookingSchema=new mongoose.Schema({
    user:{type:String,ref:"User",required:true},
@@ -26,4 +26,4 @@ const BookingSchema=new mongoose.Schema({
 
 const Booking=mongoose.model("Booking",BookingSchema);
 
-export default Booking;*/
+export default Booking;

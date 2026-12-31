@@ -1,4 +1,4 @@
-/*import mongoose from "mongoose";
+import mongoose from "mongoose";
 
 const RoomSchema=new mongoose.Schema({
    hotel:{type:String,ref:"Hotel",required:true},
@@ -14,4 +14,4 @@ const RoomSchema=new mongoose.Schema({
 
 const Room=mongoose.model("Room",RoomSchema);
 
-export default Room;*/
+export default Room;

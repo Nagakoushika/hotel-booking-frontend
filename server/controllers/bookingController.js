@@ -1,4 +1,4 @@
-/*import Booking from "../models/Booking.js"
+import Booking from "../models/Booking.js"
 import Hotel from "../models/Hotel.js"
 import Room from "../models/Room.js";
 
@@ -105,4 +105,4 @@ export const getHotelBookings=async(req,res)=>{
     }
 
 
-}*/
+}

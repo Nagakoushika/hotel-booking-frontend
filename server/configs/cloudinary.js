@@ -1,4 +1,4 @@
-/*import {v2 as cloudinary} from "cloudinary"
+import {v2 as cloudinary} from "cloudinary"
 
 const connectCloudinary=async()=>{
     cloudinary.config({
@@ -9,4 +9,4 @@ const connectCloudinary=async()=>{
     })
 }
 
-export default connectCloudinary*/
+export default connectCloudinary
