@@ -1,4 +1,4 @@
-/*import Hotel from "../models/Hotel.js";
+import Hotel from "../models/Hotel.js";
 import {v2 as cloudinary} from "cloudinary"
 import Room from "../models/Room.js"
 
@@ -23,7 +23,7 @@ export const createRoom=async(req,res)=>{
             hotel:hotel._id,
             roomType,
             pricePerNight:+pricePerNight,
-            amenities:json.parse(amenities),
+            amenities:JSON.parse(amenities),
             images,
         })
         res.json({success:true,message: "Room created successfully"})
@@ -38,7 +38,7 @@ export const createRoom=async(req,res)=>{
 //API TO GET ALL ROOMS
 export const getRooms=async(req,res)=>{
     try {
-        const rooms=await Room.find({isAvaliable:true}).populate({
+        const rooms=await Room.find({isAvailable:true}).populate({
             path:'hotel',
             populate:{
                 path:'owner',
@@ -78,5 +78,5 @@ export const toggleRoomAvailability=async(req,res)=>{
         res.json({success:false,message:error.message});
     }
 }
-*/
+
 
